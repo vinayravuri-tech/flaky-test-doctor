@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="shop-tests" tests="9">
+  <testcase classname="com.example.shop.CheckoutTest" name="placesOrder" time="0.4"/>
+  <testcase classname="com.example.shop.CheckoutTest" name="rejectsEmptyCart" time="0.4"/>
+  <testcase classname="com.example.shop.CartTest" name="addsItem" time="0.4"/>
+  <testcase classname="com.example.shop.CartTest" name="removesItem" time="0.4"/>
+  <testcase classname="com.example.shop.CartTest" name="totalIncludesTax" time="1.2">
+    <failure type="java.lang.AssertionError" message="expected [107.00] but found [100.00]">java.lang.AssertionError: expected [107.00] but found [100.00]
+	at org.testng.Assert.fail(Assert.java:110)
+	at com.example.shop.CartTest.totalIncludesTax(CartTest.java:58)</failure>
+  </testcase>
+  <testcase classname="com.example.shop.CartTest" name="expiredCouponIsIgnored" time="1.2">
+    <error type="java.lang.NullPointerException" message="Cannot invoke &quot;Coupon.getRate()&quot; because &quot;coupon&quot; is null">java.lang.NullPointerException: Cannot invoke "Coupon.getRate()" because "coupon" is null
+	at com.example.shop.Cart.applyCoupon(Cart.java:91)
+	at com.example.shop.CartTest.expiredCouponIsIgnored(CartTest.java:77)</error>
+  </testcase>
+  <testcase classname="com.example.shop.ui.SearchPageTest" name="filterByPrice" time="0.4"/>
+  <testcase classname="com.example.shop.PaymentGatewayTest" name="authorizesCard" time="1.2">
+    <error type="java.net.ConnectException" message="Connection refused: localhost/127.0.0.1:8089">java.net.ConnectException: Connection refused: localhost/127.0.0.1:8089
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at com.example.shop.PaymentGatewayTest.authorizesCard(PaymentGatewayTest.java:33)</error>
+  </testcase>
+  <testcase classname="com.example.shop.ui.SearchPageTest" name="searchShowsResults" time="0.4"/>
+</testsuite>

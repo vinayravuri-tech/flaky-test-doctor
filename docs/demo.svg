@@ -1,0 +1,156 @@
+<svg class="rich-terminal" viewBox="0 0 1726 635.5999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-2776057628-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-2776057628-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-2776057628-r1 { fill: #98a84b;font-weight: bold }
+.terminal-2776057628-r2 { fill: #c5c8c6 }
+.terminal-2776057628-r3 { fill: #c5c8c6;font-weight: bold }
+.terminal-2776057628-r4 { fill: #868887 }
+.terminal-2776057628-r5 { fill: #cc555a;font-weight: bold }
+.terminal-2776057628-r6 { fill: #d0b344;font-weight: bold }
+.terminal-2776057628-r7 { fill: #98729f;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-2776057628-clip-terminal">
+      <rect x="0" y="0" width="1707.0" height="584.5999999999999" />
+    </clipPath>
+    <clipPath id="terminal-2776057628-line-0">
+    <rect x="0" y="1.5" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-1">
+    <rect x="0" y="25.9" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-2">
+    <rect x="0" y="50.3" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-3">
+    <rect x="0" y="74.7" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-4">
+    <rect x="0" y="99.1" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-5">
+    <rect x="0" y="123.5" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-6">
+    <rect x="0" y="147.9" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-7">
+    <rect x="0" y="172.3" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-8">
+    <rect x="0" y="196.7" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-9">
+    <rect x="0" y="221.1" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-10">
+    <rect x="0" y="245.5" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-11">
+    <rect x="0" y="269.9" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-12">
+    <rect x="0" y="294.3" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-13">
+    <rect x="0" y="318.7" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-14">
+    <rect x="0" y="343.1" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-15">
+    <rect x="0" y="367.5" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-16">
+    <rect x="0" y="391.9" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-17">
+    <rect x="0" y="416.3" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-18">
+    <rect x="0" y="440.7" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-19">
+    <rect x="0" y="465.1" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-20">
+    <rect x="0" y="489.5" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-21">
+    <rect x="0" y="513.9" width="1708" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2776057628-line-22">
+    <rect x="0" y="538.3" width="1708" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1724" height="633.6" rx="8"/><text class="terminal-2776057628-title" fill="#c5c8c6" text-anchor="middle" x="862" y="27">flaky-test-doctor</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-2776057628-clip-terminal)">
+    
+    <g class="terminal-2776057628-matrix">
+    <text class="terminal-2776057628-r1" x="0" y="20" textLength="24.4" clip-path="url(#terminal-2776057628-line-0)">$&#160;</text><text class="terminal-2776057628-r1" x="24.4" y="20" textLength="329.4" clip-path="url(#terminal-2776057628-line-0)">flaky-doctor&#160;run1&#160;run2&#160;run3</text><text class="terminal-2776057628-r2" x="1708" y="20" textLength="12.2" clip-path="url(#terminal-2776057628-line-0)">
+</text><text class="terminal-2776057628-r3" x="0" y="44.4" textLength="207.4" clip-path="url(#terminal-2776057628-line-1)">flaky-test-doctor</text><text class="terminal-2776057628-r2" x="207.4" y="44.4" textLength="817.4" clip-path="url(#terminal-2776057628-line-1)">&#160;&#160;3&#160;run(s),&#160;9&#160;tests,&#160;5&#160;failing&#160;→&#160;2&#160;real-bug,&#160;1&#160;environment,&#160;2&#160;flaky</text><text class="terminal-2776057628-r2" x="1708" y="44.4" textLength="12.2" clip-path="url(#terminal-2776057628-line-1)">
+</text><text class="terminal-2776057628-r2" x="1708" y="68.8" textLength="12.2" clip-path="url(#terminal-2776057628-line-2)">
+</text><text class="terminal-2776057628-r4" x="0" y="93.2" textLength="366" clip-path="url(#terminal-2776057628-line-3)">VERDICT&#160;&#160;&#160;&#160;&#160;&#160;CONF&#160;&#160;FAILS&#160;&#160;TEST</text><text class="terminal-2776057628-r2" x="1708" y="93.2" textLength="12.2" clip-path="url(#terminal-2776057628-line-3)">
+</text><text class="terminal-2776057628-r5" x="0" y="117.6" textLength="146.4" clip-path="url(#terminal-2776057628-line-4)">real-bug&#160;&#160;&#160;&#160;</text><text class="terminal-2776057628-r2" x="146.4" y="117.6" textLength="768.6" clip-path="url(#terminal-2776057628-line-4)">&#160;0.75&#160;&#160;&#160;&#160;3/3&#160;&#160;com.example.shop.CartTest::expiredCouponIsIgnored</text><text class="terminal-2776057628-r2" x="1708" y="117.6" textLength="12.2" clip-path="url(#terminal-2776057628-line-4)">
+</text><text class="terminal-2776057628-r4" x="0" y="142" textLength="1037" clip-path="url(#terminal-2776057628-line-5)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;failed&#160;in&#160;all&#160;3&#160;run(s)&#160;with&#160;a&#160;deterministic&#160;error&#160;signature</text><text class="terminal-2776057628-r2" x="1708" y="142" textLength="12.2" clip-path="url(#terminal-2776057628-line-5)">
+</text><text class="terminal-2776057628-r4" x="0" y="166.4" textLength="1403" clip-path="url(#terminal-2776057628-line-6)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;java.lang.NullPointerException:&#160;Cannot&#160;invoke&#160;&quot;Coupon.getRate()&quot;&#160;because&#160;&quot;coupon&quot;&#160;is&#160;null</text><text class="terminal-2776057628-r2" x="1708" y="166.4" textLength="12.2" clip-path="url(#terminal-2776057628-line-6)">
+</text><text class="terminal-2776057628-r2" x="0" y="190.8" textLength="1171.2" clip-path="url(#terminal-2776057628-line-7)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;hint:&#160;Null/None&#160;dereference&#160;in&#160;the&#160;code&#160;under&#160;test&#160;or&#160;the&#160;test&#160;itself.</text><text class="terminal-2776057628-r2" x="1708" y="190.8" textLength="12.2" clip-path="url(#terminal-2776057628-line-7)">
+</text><text class="terminal-2776057628-r5" x="0" y="215.2" textLength="146.4" clip-path="url(#terminal-2776057628-line-8)">real-bug&#160;&#160;&#160;&#160;</text><text class="terminal-2776057628-r2" x="146.4" y="215.2" textLength="695.4" clip-path="url(#terminal-2776057628-line-8)">&#160;0.75&#160;&#160;&#160;&#160;3/3&#160;&#160;com.example.shop.CartTest::totalIncludesTax</text><text class="terminal-2776057628-r2" x="1708" y="215.2" textLength="12.2" clip-path="url(#terminal-2776057628-line-8)">
+</text><text class="terminal-2776057628-r4" x="0" y="239.6" textLength="1037" clip-path="url(#terminal-2776057628-line-9)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;failed&#160;in&#160;all&#160;3&#160;run(s)&#160;with&#160;a&#160;deterministic&#160;error&#160;signature</text><text class="terminal-2776057628-r2" x="1708" y="239.6" textLength="12.2" clip-path="url(#terminal-2776057628-line-9)">
+</text><text class="terminal-2776057628-r4" x="0" y="264" textLength="1073.6" clip-path="url(#terminal-2776057628-line-10)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;java.lang.AssertionError:&#160;expected&#160;[107.00]&#160;but&#160;found&#160;[100.00]</text><text class="terminal-2776057628-r2" x="1708" y="264" textLength="12.2" clip-path="url(#terminal-2776057628-line-10)">
+</text><text class="terminal-2776057628-r2" x="0" y="288.4" textLength="1305.4" clip-path="url(#terminal-2776057628-line-11)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;hint:&#160;Assertion&#160;mismatch:&#160;the&#160;code&#160;(or&#160;the&#160;test&#x27;s&#160;expectation)&#160;changed&#160;behaviour.</text><text class="terminal-2776057628-r2" x="1708" y="288.4" textLength="12.2" clip-path="url(#terminal-2776057628-line-11)">
+</text><text class="terminal-2776057628-r6" x="0" y="312.8" textLength="146.4" clip-path="url(#terminal-2776057628-line-12)">environment&#160;</text><text class="terminal-2776057628-r2" x="146.4" y="312.8" textLength="793" clip-path="url(#terminal-2776057628-line-12)">&#160;0.70&#160;&#160;&#160;&#160;2/3&#160;&#160;com.example.shop.PaymentGatewayTest::authorizesCard</text><text class="terminal-2776057628-r2" x="1708" y="312.8" textLength="12.2" clip-path="url(#terminal-2776057628-line-12)">
+</text><text class="terminal-2776057628-r4" x="0" y="337.2" textLength="1085.8" clip-path="url(#terminal-2776057628-line-13)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;intermittent&#160;(2/3&#160;runs&#160;failed)&#160;with&#160;an&#160;infrastructure&#160;signature</text><text class="terminal-2776057628-r2" x="1708" y="337.2" textLength="12.2" clip-path="url(#terminal-2776057628-line-13)">
+</text><text class="terminal-2776057628-r4" x="0" y="361.6" textLength="1183.4" clip-path="url(#terminal-2776057628-line-14)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;java.net.ConnectException:&#160;Connection&#160;refused:&#160;localhost/127.0.0.1:8089</text><text class="terminal-2776057628-r2" x="1708" y="361.6" textLength="12.2" clip-path="url(#terminal-2776057628-line-14)">
+</text><text class="terminal-2776057628-r2" x="0" y="386" textLength="1427.4" clip-path="url(#terminal-2776057628-line-15)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;hint:&#160;A&#160;dependency&#160;was&#160;unreachable;&#160;check&#160;service&#160;health&#160;checks&#160;and&#160;startup&#160;ordering&#160;in&#160;CI.</text><text class="terminal-2776057628-r2" x="1708" y="386" textLength="12.2" clip-path="url(#terminal-2776057628-line-15)">
+</text><text class="terminal-2776057628-r7" x="0" y="410.4" textLength="146.4" clip-path="url(#terminal-2776057628-line-16)">flaky&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2776057628-r2" x="146.4" y="410.4" textLength="829.6" clip-path="url(#terminal-2776057628-line-16)">&#160;0.85&#160;&#160;&#160;&#160;1/4&#160;&#160;com.example.shop.ui.SearchPageTest::searchShowsResults</text><text class="terminal-2776057628-r2" x="1708" y="410.4" textLength="12.2" clip-path="url(#terminal-2776057628-line-16)">
+</text><text class="terminal-2776057628-r4" x="0" y="434.8" textLength="780.8" clip-path="url(#terminal-2776057628-line-17)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;failed&#160;1&#160;of&#160;4&#160;runs&#160;and&#160;passed&#160;the&#160;rest</text><text class="terminal-2776057628-r2" x="1708" y="434.8" textLength="12.2" clip-path="url(#terminal-2776057628-line-17)">
+</text><text class="terminal-2776057628-r4" x="0" y="459.2" textLength="1537.2" clip-path="url(#terminal-2776057628-line-18)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;org.openqa.selenium.TimeoutException:&#160;Expected&#160;condition&#160;failed:&#160;waiting&#160;for&#160;visibility&#160;of&#160;By.id:&#160;r…</text><text class="terminal-2776057628-r2" x="1708" y="459.2" textLength="12.2" clip-path="url(#terminal-2776057628-line-18)">
+</text><text class="terminal-2776057628-r2" x="0" y="483.6" textLength="1622.6" clip-path="url(#terminal-2776057628-line-19)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;hint:&#160;Timing-dependent:&#160;replace&#160;fixed&#160;sleeps&#160;with&#160;condition-based&#160;waits;&#160;check&#160;if&#160;CI&#160;needs&#160;a&#160;longer&#160;budget.</text><text class="terminal-2776057628-r2" x="1708" y="483.6" textLength="12.2" clip-path="url(#terminal-2776057628-line-19)">
+</text><text class="terminal-2776057628-r7" x="0" y="508" textLength="146.4" clip-path="url(#terminal-2776057628-line-20)">flaky&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2776057628-r2" x="146.4" y="508" textLength="768.6" clip-path="url(#terminal-2776057628-line-20)">&#160;0.75&#160;&#160;&#160;&#160;1/3&#160;&#160;com.example.shop.ui.SearchPageTest::filterByPrice</text><text class="terminal-2776057628-r2" x="1708" y="508" textLength="12.2" clip-path="url(#terminal-2776057628-line-20)">
+</text><text class="terminal-2776057628-r4" x="0" y="532.4" textLength="780.8" clip-path="url(#terminal-2776057628-line-21)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;failed&#160;1&#160;of&#160;3&#160;runs&#160;and&#160;passed&#160;the&#160;rest</text><text class="terminal-2776057628-r2" x="1708" y="532.4" textLength="12.2" clip-path="url(#terminal-2776057628-line-21)">
+</text><text class="terminal-2776057628-r4" x="0" y="556.8" textLength="1537.2" clip-path="url(#terminal-2776057628-line-22)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;org.openqa.selenium.StaleElementReferenceException:&#160;stale&#160;element&#160;reference:&#160;stale&#160;element&#160;not&#160;foun…</text><text class="terminal-2776057628-r2" x="1708" y="556.8" textLength="12.2" clip-path="url(#terminal-2776057628-line-22)">
+</text><text class="terminal-2776057628-r2" x="0" y="581.2" textLength="1476.2" clip-path="url(#terminal-2776057628-line-23)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;↳&#160;hint:&#160;The&#160;DOM&#160;re-rendered&#160;between&#160;locating&#160;and&#160;using&#160;the&#160;element;&#160;re-locate&#160;it&#160;inside&#160;the&#160;wait.</text><text class="terminal-2776057628-r2" x="1708" y="581.2" textLength="12.2" clip-path="url(#terminal-2776057628-line-23)">
+</text>
+    </g>
+    </g>
+</svg>

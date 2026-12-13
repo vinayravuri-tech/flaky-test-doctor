@@ -1,0 +1,52 @@
+name: "flaky-test-doctor"
+description: "Classify failing tests as flaky, environment, or real bug from JUnit/TestNG XML, with PR annotations and a job summary."
+author: "Vinay Ravuri"
+branding:
+  icon: "activity"
+  color: "purple"
+
+inputs:
+  reports:
+    description: >
+      Space-separated report locations. Each one is a run: a file, a directory,
+      or a glob such as 'target/surefire-reports/*.xml'.
+    required: true
+  fail-on:
+    description: "Comma-separated verdicts that fail the step (real-bug, environment, flaky, unknown) or 'none'."
+    default: "real-bug"
+  min-confidence:
+    description: "Hide diagnoses below this confidence (0-1)."
+    default: "0"
+  llm:
+    description: "Set to 'true' to add Claude explanations (needs anthropic-api-key)."
+    default: "false"
+  anthropic-api-key:
+    description: "Anthropic API key, only used when llm is 'true'."
+    default: ""
+  python-version:
+    description: "Python version used to run the tool."
+    default: "3.12"
+
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+    - name: Install flaky-test-doctor
+      shell: bash
+      run: pip install --quiet "${{ github.action_path }}"
+    - name: Diagnose
+      shell: bash
+      env:
+        ANTHROPIC_API_KEY: ${{ inputs.anthropic-api-key }}
+        FD_REPORTS: ${{ inputs.reports }}
+        FD_FAIL_ON: ${{ inputs.fail-on }}
+        FD_MIN_CONF: ${{ inputs.min-confidence }}
+        FD_LLM: ${{ inputs.llm }}
+      run: |
+        set -f  # let flaky-doctor expand globs itself (supports **)
+        extra=()
+        if [ "$FD_LLM" = "true" ]; then extra+=(--llm); fi
+        # shellcheck disable=SC2086
+        flaky-doctor $FD_REPORTS --format github --fail-on "$FD_FAIL_ON" --min-confidence "$FD_MIN_CONF" "${extra[@]}"
